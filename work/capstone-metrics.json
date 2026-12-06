@@ -1,0 +1,45 @@
+{
+  "source": "FlyRank internship warehouse, daily GSC content performance",
+  "windows": [
+    "2026-03-01",
+    "2026-04-01",
+    "2026-05-01",
+    "2026-06-01"
+  ],
+  "seed": 42,
+  "row_counts": {
+    "train_pair": {
+      "eligible_at_decision": 94503,
+      "matched_complete_future": 94503
+    },
+    "test_pair": {
+      "eligible_at_decision": 106609,
+      "matched_complete_future": 103316
+    },
+    "train": 82624,
+    "holdout": 14858,
+    "train_clients": 29,
+    "holdout_clients": 14
+  },
+  "holdout_prevalence": 0.39547718400861487,
+  "metrics": {
+    "prior_impressions": {
+      "precision_at_20": 0.45,
+      "precision_at_50": 0.44,
+      "precision_at_100": 0.44,
+      "average_precision": 0.35446938780225373
+    },
+    "random_forest": {
+      "precision_at_20": 0.6,
+      "precision_at_50": 0.62,
+      "precision_at_100": 0.61,
+      "average_precision": 0.45617887890185904
+    }
+  },
+  "winner_at_50": "random_forest",
+  "reviewed_50": {
+    "matches": 31,
+    "nonmatches": 19
+  },
+  "note": "Complete future measurement is needed for labels; this evidence applies to observed eligible pages only."
+}
